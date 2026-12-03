@@ -4,15 +4,15 @@ Repositorio oficial de descargas y actualizaciones de RadioNube Streamer.
 ---
 
 ### 🚀 Última Versión Disponible
-- _Última compilación: Versión **v0.7.1**_
-- **Link para ver novedades y Descargar**: [Aquí](https://github.com/altomarketing/radionube-studio/releases/latest) (Versión **v0.7.1**)
+- _Última compilación: Versión **v0.8.0**_
+- **Link para ver novedades y Descargar**: [Aquí](https://github.com/altomarketing/radionube-studio/releases/latest) (Versión **v0.8.0**)
 
-#### 📦 Enlaces de Descarga Directa (v0.7.1):
-- 🪟 **Windows Instalador (.exe)**: [RadioNube.Streamer_0.7.1_x64-setup.exe](https://github.com/altomarketing/radionube-studio/releases/download/v0.7.1/RadioNube.Streamer_0.7.1_x64-setup.exe)
-- 🪟 **Windows (.msi)**: [RadioNube.Streamer_0.7.1_x64_en-US.msi](https://github.com/altomarketing/radionube-studio/releases/download/v0.7.1/RadioNube.Streamer_0.7.1_x64_en-US.msi)
-- 🐧 **Linux (.AppImage)**: [RadioNube.Streamer_0.7.1_amd64.AppImage](https://github.com/altomarketing/radionube-studio/releases/download/v0.7.1/RadioNube.Streamer_0.7.1_amd64.AppImage)
-- 🐧 **Linux (.deb)**: [RadioNube.Streamer_0.7.1_amd64.deb](https://github.com/altomarketing/radionube-studio/releases/download/v0.7.1/RadioNube.Streamer_0.7.1_amd64.deb)
-- 🐧 **Linux (.rpm)**: [RadioNube.Streamer-0.7.1-1.x86_64.rpm](https://github.com/altomarketing/radionube-studio/releases/download/v0.7.1/RadioNube.Streamer-0.7.1-1.x86_64.rpm)
+#### 📦 Enlaces de Descarga Directa (v0.8.0):
+- 🪟 **Windows Instalador (.exe)**: [RadioNube.Streamer_0.8.0_x64-setup.exe](https://github.com/altomarketing/radionube-studio/releases/download/v0.8.0/RadioNube.Streamer_0.8.0_x64-setup.exe)
+- 🪟 **Windows (.msi)**: [RadioNube.Streamer_0.8.0_x64_en-US.msi](https://github.com/altomarketing/radionube-studio/releases/download/v0.8.0/RadioNube.Streamer_0.8.0_x64_en-US.msi)
+- 🐧 **Linux (.AppImage)**: [RadioNube.Streamer_0.8.0_amd64.AppImage](https://github.com/altomarketing/radionube-studio/releases/download/v0.8.0/RadioNube.Streamer_0.8.0_amd64.AppImage)
+- 🐧 **Linux (.deb)**: [RadioNube.Streamer_0.8.0_amd64.deb](https://github.com/altomarketing/radionube-studio/releases/download/v0.8.0/RadioNube.Streamer_0.8.0_amd64.deb)
+- 🐧 **Linux (.rpm)**: [RadioNube.Streamer-0.8.0-1.x86_64.rpm](https://github.com/altomarketing/radionube-studio/releases/download/v0.8.0/RadioNube.Streamer-0.8.0-1.x86_64.rpm)
 
 ---
 
